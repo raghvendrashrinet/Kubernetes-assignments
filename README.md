@@ -43,6 +43,7 @@ Release:
 - [3.7](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.7)
 - [3.8](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.8)
 - [3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.9)
+- [3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.10)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -113,3 +114,5 @@ Port-Forward
   Pipeline Delete Environment
 - [Excercise 3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.9%20PaasDB-Vs-DIY)
   PaasDB-Vs-DIY
+- [Excercise 3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.9%20PaasDB-Vs-DIY)
+  
