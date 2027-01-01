@@ -40,6 +40,7 @@ Release:
 - [3.4](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.4)
 - [3.5](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.5)
 - [3.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.6)
+- [3.7](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.7)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -104,3 +105,5 @@ Port-Forward
   Use Kustomize
 - [Excercise 3.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.6.%20The%20project%2C%20step%2015)
   CI-CD pipeline
+- [Excercise 3.7](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.7.%20The%20project%2C%20step%2016%20Multi_Env)
+  CI-CD pipeline Multi Environment 
