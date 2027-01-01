@@ -38,6 +38,7 @@ Release:
 - [3.2](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.2)
 - [3.3](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.3)
 - [3.4](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.4)
+- [3.5](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.5)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -96,5 +97,7 @@ Port-Forward
   Logout app with Ingress and Ingress Controller on Azure
 - [Excercise 3.3](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.3/Projects/3.3%20To%20the%20Gateway-Pingpon%20app%20with%20GatewayAPI-Azure)
   Gateway API  with Azure
-- [Excercise 3.3] (https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.4%20Rewritten%20routing)
+- [Excercise 3.4](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.4%20Rewritten%20routing)
   Rewrite Route
+- [Excercise 3.5](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.5.%20The%20project%2C%20step%2014)
+  Use Kustomize
