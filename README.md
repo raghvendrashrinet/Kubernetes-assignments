@@ -114,5 +114,7 @@ Port-Forward
   Pipeline Delete Environment
 - [Excercise 3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.9%20PaasDB-Vs-DIY)
   PaasDB-Vs-DIY
-- [Excercise 3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.9%20PaasDB-Vs-DIY)
+- [Excercise 3.10]([https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.9%20PaasDB-Vs-DIY](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.10.%20The%20project%2C%20step%2018_PostgreeBackup_Cronjob_to_StorageAcc_blob))
+  Cronjob  PostgreSQL backups to Azure Blob Storage
+
   
