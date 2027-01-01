@@ -1,0 +1,96 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - staging
+
+jobs:
+  ci-build:
+    runs-on: ubuntu-latest
+    outputs:
+      backend_tag: ${{ steps.image-tags.outputs.backend_tag }}
+      frontend_tag: ${{ steps.image-tags.outputs.frontend_tag }}
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Run Unit Tests
+        run: echo "Run unit tests here"
+
+      - name: Form Image Tags
+        id: image-tags
+        env:
+          REGISTRY_NAME: ${{ vars.REGISTRY_NAME }}
+        run: |
+          if [[ -z "$REGISTRY_NAME" ]]; then
+            echo "::error::Repository variable REGISTRY_NAME must be set to the Docker Hub username or organization."
+            exit 1
+          fi
+          BACKEND_TAG="${REGISTRY_NAME}/projects:todo-backend-${GITHUB_SHA}"
+          FRONTEND_TAG="${REGISTRY_NAME}/projects:todo-frontend-${GITHUB_SHA}"
+          echo "BACKEND_TAG=$BACKEND_TAG" >> "$GITHUB_ENV"
+          echo "FRONTEND_TAG=$FRONTEND_TAG" >> "$GITHUB_ENV"
+          echo "backend_tag=$BACKEND_TAG" >> "$GITHUB_OUTPUT"
+          echo "frontend_tag=$FRONTEND_TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ vars.REGISTRY_NAME }}
+          password: ${{ secrets.REGISTRY_PASSWORD }}
+
+      - name: Build & Push Backend and Frontend Images
+        run: |
+          docker build -t "$BACKEND_TAG" ./Backend
+          docker build -t "$FRONTEND_TAG" ./Frontend
+          docker push "$BACKEND_TAG"
+          docker push "$FRONTEND_TAG"
+
+  cd-deploy:
+    needs: ci-build
+    runs-on: ubuntu-latest
+    env:
+      BACKEND_TAG: ${{ needs.ci-build.outputs.backend_tag }}
+      FRONTEND_TAG: ${{ needs.ci-build.outputs.frontend_tag }}
+    # permissions:
+    #   id-token: write
+    #   contents: read
+    steps:
+      - uses: actions/checkout@v3
+
+      - name: Azure Login
+        uses: azure/login@v1
+        with:
+          creds: ${{ secrets.AZURE_CREDENTIALS }}
+
+      - name: Set AKS context
+        uses: azure/aks-set-context@v3
+        with:
+          resource-group: rg1
+          cluster-name: myAKSCluster
+
+      - name: Set Namespace
+        run: |
+          if [[ "${GITHUB_REF}" == "refs/heads/main" ]]; then
+            echo "NAMESPACE=project" >> $GITHUB_ENV
+          else
+            # sanitize branch name (replace / with -)
+            BRANCH_NAME=$(echo "${GITHUB_REF_NAME}" | tr '/' '-')
+            echo "NAMESPACE=$BRANCH_NAME" >> $GITHUB_ENV
+          fi
+
+      - name: Set up Kustomize
+        uses: imranismail/setup-kustomize@v3
+
+      - name: Deploy using Kustomize & verify rollout
+        run: |
+          kubectl create namespace "$NAMESPACE" || true
+          kubectl config set-context --current --namespace="$NAMESPACE"
+          kustomize edit set namespace "$NAMESPACE"
+          kustomize edit set image BACKEND_IMAGE="$BACKEND_TAG" FRONTEND_IMAGE="$FRONTEND_TAG"
+          kustomize build . | kubectl apply -f -
+          kubectl rollout status deployment/todo-backend -n "$NAMESPACE" --timeout=120s
+          kubectl rollout status deployment/frontend-deployment -n "$NAMESPACE" --timeout=120s
+          kubectl get services -n "$NAMESPACE" -o wide
