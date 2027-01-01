@@ -45,6 +45,7 @@ Release:
 - [3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.9)
 - [3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.10)
 - [3.11](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.11)
+- [3.12](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.12)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -119,4 +120,5 @@ Port-Forward
   Cronjob  PostgreSQL backups to Azure Blob Storage
 - [Excercise 3.11](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.11.%20The%20project%2C%20step%2019%20resource%20limit)
   Resource Limit
-  
+- [Excercise 3.12](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.12.%20The%20project%2C%20step%2020)
+  Log analytics logs
