@@ -44,6 +44,7 @@ Release:
 - [3.8](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.8)
 - [3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.9)
 - [3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.10)
+- [3.11](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.11)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -116,5 +117,6 @@ Port-Forward
   PaasDB-Vs-DIY
 - [Excercise 3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.10.%20The%20project%2C%20step%2018_PostgreeBackup_Cronjob_to_StorageAcc_blob)
   Cronjob  PostgreSQL backups to Azure Blob Storage
-
+- [Excercise 3.11](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.11.%20The%20project%2C%20step%2019%20resource%20limit)
+  Resource Limit
   
