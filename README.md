@@ -42,6 +42,7 @@ Release:
 - [3.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.6)
 - [3.7](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.7)
 - [3.8](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.8)
+- [3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.9)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -110,4 +111,5 @@ Port-Forward
   CI-CD pipeline Multi Environment
 - [Excercise 3.8](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.8.%20The%20project%2C%20step%2017%20delete%20env)
   Pipeline Delete Environment
-
+- [Excercise 3.9](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.9%20PaasDB-Vs-DIY)
+  PaasDB-Vs-DIY
