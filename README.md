@@ -93,5 +93,5 @@ Port-Forward
    Pingpong App on the Azure Cloud
 - [Excercise 3.2](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.2%20Pingpon%20app%20with%20Ingress(both%20app%20in%20FastAPI))
   Logout app with Ingress and Ingress Controller on Azure
-- [Excercise 3.3](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.2%20Pingpon%20app%20with%20Ingress(both%20app%20in%20FastAPI))
+- [Excercise 3.3](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.3/Projects/3.3%20To%20the%20Gateway-Pingpon%20app%20with%20GatewayAPI-Azure)
   Gateway API  with Azure
