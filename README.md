@@ -46,6 +46,9 @@ Release:
 - [3.10](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.10)
 - [3.11](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.11)
 - [3.12](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/3.12)
+
+**Chapter 5**
+- [4.1](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.1)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -122,3 +125,9 @@ Port-Forward
   Resource Limit
 - [Excercise 3.12](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/3.12.%20The%20project%2C%20step%2020)
   Log analytics logs
+  
+**Chapter 5**
+- [Excercise 4.1](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.1.%20Readines%20probe)
+  Readiness Probe
+  
+  
