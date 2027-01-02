@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AnalysisTemplate
+metadata:
+  name: pingpong-cpu-rate
+spec:
+  metrics:
+    - name: pingpong-ns-cpu-rate
+      interval: 30s
+      count: 1
+      successCondition: result[0] < 0.5
+      failureLimit: 1
+      provider:
+        prometheus:
+          address: http://prom-prometheus-server.prometheus.svc.cluster.local:80
+          query: |
+            sum(
+              rate(container_cpu_usage_seconds_total{namespace="default", container!=""}[5m])
+            )
