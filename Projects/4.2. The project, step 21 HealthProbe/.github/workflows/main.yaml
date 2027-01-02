@@ -1,0 +1,40 @@
+name: Cleanup Environment
+
+on:
+  delete:
+    branches:
+      - '**'   # trigger on deletion of any branch
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Azure Login
+        uses: azure/login@v1
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Set AKS context
+        uses: azure/aks-set-context@v3
+        with:
+          resource-group: myRG
+          cluster-name: myAKSCluster
+
+      - name: Determine Namespace
+        run: |
+          if [[ "${GITHUB_REF}" == "refs/heads/main" ]]; then
+            echo "NAMESPACE=project" >> $GITHUB_ENV
+          else
+            BRANCH_NAME=$(echo "${GITHUB_REF_NAME}" | tr '/' '-')
+            echo "NAMESPACE=$BRANCH_NAME" >> $GITHUB_ENV
+          fi
+
+      - name: Delete Namespace
+        run: |
+          echo "Deleting namespace: $NAMESPACE"
+          kubectl delete namespace $NAMESPACE --ignore-not-found=true
