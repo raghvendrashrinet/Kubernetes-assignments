@@ -53,6 +53,7 @@ Release:
 - [4.3](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.3)
 - [4.4](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.4)
 - [4.5](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.5)
+- [4.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.6)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -141,4 +142,6 @@ Port-Forward
   Canary - PingPongApp
 - [Excercise 4.5](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.5.%20The%20project%2C%20step%2022)
   The project, step 22
+- [Excercise 4.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.6.%20The%20project%2C%20step%2023)
+  The project, step 23
   
