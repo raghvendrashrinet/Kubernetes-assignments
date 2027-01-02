@@ -49,6 +49,7 @@ Release:
 
 **Chapter 5**
 - [4.1](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.1)
+- [4.2](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.2)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -129,5 +130,7 @@ Port-Forward
 **Chapter 5**
 - [Excercise 4.1](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.1.%20Readines%20probe)
   Readiness Probe
+- [Excercise 4.2](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.2.%20The%20project%2C%20step%2021%20HealthProbe)
+  ToDo App Health probe
   
   
