@@ -54,6 +54,7 @@ Release:
 - [4.4](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.4)
 - [4.5](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.5)
 - [4.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.6)
+- [4.7](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/4.7)
 ---
 ## ProjectRepoLink
 - [Exercise1.1](https://github.com/raghvendrashrinet/Kubernetesassignments/tree/main/Projects/2.webapp-on-port)  Log Output Application  
@@ -144,4 +145,5 @@ Port-Forward
   The project, step 22
 - [Excercise 4.6](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.6.%20The%20project%2C%20step%2023)
   The project, step 23
-  
+- [Excercise 4.7](https://github.com/raghvendrashrinet/Kubernetes-assignments/tree/main/Projects/4.7.%20Baby%20steps%20to%20GitOps)
+  Baby steps to GitOps
