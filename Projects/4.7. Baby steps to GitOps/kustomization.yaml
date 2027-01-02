@@ -1,0 +1,19 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - manifest/00-postgres-db.yaml
+  - manifest/cm-env.yaml
+  - manifest/cm-file.yaml
+  - manifest/deployment-ping.yaml
+  - manifest/deployment_logout.yaml
+  - manifest/service_pong.yaml
+  - manifest/service_logout.yaml
+  - manifest/ingress.yaml
+
+images:
+  - name: PINGPONG_IMAGE
+    newName: raghvendrashrinet/projects
+    newTag: pingpong4.1
+  - name: LOGOUT_IMAGE
+    newName: raghvendrashrinet/projects
+    newTag: logout4.1

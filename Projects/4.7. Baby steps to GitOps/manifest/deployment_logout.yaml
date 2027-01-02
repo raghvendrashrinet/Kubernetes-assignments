@@ -1,0 +1,40 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: logout
+  name: logout
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: logout
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: logout
+    spec:
+      volumes:
+      - name : file-mount
+        configMap:
+          name: cm-file
+      containers:
+      - image: LOGOUT_IMAGE
+        name: projects
+        imagePullPolicy: Always 
+        readinessProbe:
+            initialDelaySeconds: 10
+            periodSeconds: 5
+            httpGet:
+              path: /healthz
+              port: 5000
+        volumeMounts:
+        - name: file-mount
+          mountPath: /data
+        envFrom:
+        - configMapRef:
+            name: cm-env
+        resources: {}
+status: {}
+

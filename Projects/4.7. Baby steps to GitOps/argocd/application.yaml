@@ -1,0 +1,18 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: baby-steps-to-gitops
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/raghvendrashrinet/helsinki-cloud-native.git
+    targetRevision: main
+    path: Kubernetes/Chapter-5 GitOps and friends/4.7. Baby steps to GitOps
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: default
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
